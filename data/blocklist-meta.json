@@ -3,14 +3,14 @@
   "hash": "sha256-truncated-64-bit",
   "hashBytes": 8,
   "entryBytes": 9,
-  "generatedAt": "2026-12-01T21:30:06.242Z",
+  "generatedAt": "2026-12-03T02:38:02.594Z",
   "sources": [
     {
       "name": "HaGeZi Multi NORMAL",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/multi.txt",
       "status": "ok",
-      "bytes": 4048348,
-      "entries": 180155,
+      "bytes": 3988005,
+      "entries": 177424,
       "categories": [
         "ads",
         "trackers"
@@ -21,8 +21,8 @@
       "name": "OISD Big",
       "url": "https://cdn.jsdelivr.net/gh/sjhgvr/oisd@main/domainswild2_big.txt",
       "status": "ok",
-      "bytes": 4142871,
-      "entries": 212179,
+      "bytes": 4152049,
+      "entries": 212568,
       "categories": [
         "ads",
         "trackers"
@@ -45,8 +45,8 @@
       "name": "Phishing Army Extended",
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "status": "ok",
-      "bytes": 3187322,
-      "entries": 146927,
+      "bytes": 3180396,
+      "entries": 146856,
       "categories": [
         "phishing"
       ],
@@ -56,8 +56,8 @@
       "name": "HaGeZi Fake",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/fake.txt",
       "status": "ok",
-      "bytes": 209652,
-      "entries": 10701,
+      "bytes": 209163,
+      "entries": 10682,
       "categories": [
         "scam"
       ],
@@ -100,8 +100,8 @@
       "name": "HaGeZi Threat Intelligence Mini",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif.mini.txt",
       "status": "ok",
-      "bytes": 3365384,
-      "entries": 167117,
+      "bytes": 3366337,
+      "entries": 167244,
       "categories": [
         "malware",
         "phishing",
@@ -128,22 +128,22 @@
     "count": 10
   },
   "categoryCounts": {
-    "ads": 380128,
-    "trackers": 380128,
-    "malware": 166810,
-    "phishing": 255539,
-    "scam": 175121,
-    "cryptoScam": 360820,
+    "ads": 377625,
+    "trackers": 377625,
+    "malware": 166939,
+    "phishing": 255701,
+    "scam": 175268,
+    "cryptoScam": 360947,
     "gambling": 6744
   },
   "totals": {
-    "parsedEntries": 1011017,
-    "uniqueDomains": 688445,
-    "allowlisted": 4978,
-    "blockedDomains": 683467,
-    "hashes": 683467,
+    "parsedEntries": 1008712,
+    "uniqueDomains": 685900,
+    "allowlisted": 4977,
+    "blockedDomains": 680923,
+    "hashes": 680923,
     "collisions": 0,
-    "binBytes": 6151203,
-    "binSha256": "ed3eef7b495c18c768798d6893761e01f08763d17674a71bae8a20aa261e9471"
+    "binBytes": 6128307,
+    "binSha256": "07711ea9d0a2141a791d538254b8575116df56e125f7ba11f40e929a51a931a9"
   }
 }
