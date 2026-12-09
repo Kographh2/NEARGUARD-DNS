@@ -3,14 +3,14 @@
   "hash": "sha256-truncated-64-bit",
   "hashBytes": 8,
   "entryBytes": 9,
-  "generatedAt": "2026-12-08T14:39:28.192Z",
+  "generatedAt": "2026-12-09T16:59:08.083Z",
   "sources": [
     {
       "name": "HaGeZi Multi NORMAL",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/multi.txt",
       "status": "ok",
-      "bytes": 3777223,
-      "entries": 171531,
+      "bytes": 3804300,
+      "entries": 172575,
       "categories": [
         "ads",
         "trackers"
@@ -21,8 +21,8 @@
       "name": "OISD Big",
       "url": "https://cdn.jsdelivr.net/gh/sjhgvr/oisd@main/domainswild2_big.txt",
       "status": "ok",
-      "bytes": 4228353,
-      "entries": 216286,
+      "bytes": 4283291,
+      "entries": 218955,
       "categories": [
         "ads",
         "trackers"
@@ -33,8 +33,8 @@
       "name": "StevenBlack Unified",
       "url": "https://cdn.jsdelivr.net/gh/StevenBlack/hosts@master/hosts",
       "status": "ok",
-      "bytes": 2457086,
-      "entries": 80607,
+      "bytes": 2654353,
+      "entries": 87678,
       "categories": [
         "ads",
         "trackers"
@@ -45,8 +45,8 @@
       "name": "Phishing Army Extended",
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "status": "ok",
-      "bytes": 3238452,
-      "entries": 148420,
+      "bytes": 3277095,
+      "entries": 150268,
       "categories": [
         "phishing"
       ],
@@ -56,8 +56,8 @@
       "name": "HaGeZi Fake",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/fake.txt",
       "status": "ok",
-      "bytes": 199244,
-      "entries": 10106,
+      "bytes": 198545,
+      "entries": 10075,
       "categories": [
         "scam"
       ],
@@ -89,8 +89,8 @@
       "name": "StevenBlack Gambling",
       "url": "https://cdn.jsdelivr.net/gh/StevenBlack/hosts@master/alternates/gambling-only/hosts",
       "status": "ok",
-      "bytes": 149253,
-      "entries": 6744,
+      "bytes": 149443,
+      "entries": 6753,
       "categories": [
         "gambling"
       ],
@@ -100,8 +100,8 @@
       "name": "HaGeZi Threat Intelligence Mini",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif.mini.txt",
       "status": "ok",
-      "bytes": 2604216,
-      "entries": 129153,
+      "bytes": 2588094,
+      "entries": 127535,
       "categories": [
         "malware",
         "phishing",
@@ -128,22 +128,22 @@
     "count": 10
   },
   "categoryCounts": {
-    "ads": 372677,
-    "trackers": 372677,
-    "malware": 128848,
-    "phishing": 221994,
-    "scam": 137132,
-    "cryptoScam": 322897,
-    "gambling": 6744
+    "ads": 378367,
+    "trackers": 378367,
+    "malware": 127204,
+    "phishing": 219788,
+    "scam": 135490,
+    "cryptoScam": 321255,
+    "gambling": 6753
   },
   "totals": {
-    "parsedEntries": 969426,
-    "uniqueDomains": 680915,
-    "allowlisted": 4985,
-    "blockedDomains": 675930,
-    "hashes": 675930,
+    "parsedEntries": 980418,
+    "uniqueDomains": 687992,
+    "allowlisted": 4995,
+    "blockedDomains": 682997,
+    "hashes": 682997,
     "collisions": 0,
-    "binBytes": 6083370,
-    "binSha256": "7d717d7b35db31b6fbf89ce6c59fc3266faf37db3961cc2fdb3ffd8990463dba"
+    "binBytes": 6146973,
+    "binSha256": "c967e340e2175767d727dad5979bd84c9a7a44e69e73041e7db5e00ccb104ff2"
   }
 }
