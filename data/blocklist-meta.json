@@ -3,14 +3,14 @@
   "hash": "sha256-truncated-64-bit",
   "hashBytes": 8,
   "entryBytes": 9,
-  "generatedAt": "2026-12-16T14:35:17.748Z",
+  "generatedAt": "2026-12-17T10:03:52.499Z",
   "sources": [
     {
       "name": "HaGeZi Multi NORMAL",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/multi.txt",
       "status": "ok",
-      "bytes": 3935210,
-      "entries": 177587,
+      "bytes": 3934345,
+      "entries": 177554,
       "categories": [
         "ads",
         "trackers"
@@ -45,8 +45,8 @@
       "name": "Phishing Army Extended",
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "status": "ok",
-      "bytes": 3274237,
-      "entries": 150303,
+      "bytes": 3298837,
+      "entries": 151392,
       "categories": [
         "phishing"
       ],
@@ -56,8 +56,8 @@
       "name": "HaGeZi Fake",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/fake.txt",
       "status": "ok",
-      "bytes": 191311,
-      "entries": 9716,
+      "bytes": 189420,
+      "entries": 9622,
       "categories": [
         "scam"
       ],
@@ -100,8 +100,8 @@
       "name": "HaGeZi Threat Intelligence Mini",
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif.mini.txt",
       "status": "ok",
-      "bytes": 2562736,
-      "entries": 125854,
+      "bytes": 2570587,
+      "entries": 126284,
       "categories": [
         "malware",
         "phishing",
@@ -128,22 +128,22 @@
     "count": 10
   },
   "categoryCounts": {
-    "ads": 381488,
-    "trackers": 381488,
-    "malware": 125507,
-    "phishing": 218055,
-    "scam": 133803,
-    "cryptoScam": 319562,
+    "ads": 381490,
+    "trackers": 381490,
+    "malware": 125934,
+    "phishing": 219233,
+    "scam": 134229,
+    "cryptoScam": 319992,
     "gambling": 6753
   },
   "totals": {
-    "parsedEntries": 985048,
-    "uniqueDomains": 691858,
-    "allowlisted": 4976,
-    "blockedDomains": 686882,
-    "hashes": 686882,
+    "parsedEntries": 986440,
+    "uniqueDomains": 693325,
+    "allowlisted": 4987,
+    "blockedDomains": 688338,
+    "hashes": 688338,
     "collisions": 0,
-    "binBytes": 6181938,
-    "binSha256": "3f28443ed24f0efca3038116e56d21f81797052847b0a7d1a298d1f1a0888061"
+    "binBytes": 6195042,
+    "binSha256": "3511fba4a3867c725f6bd8c4829fb8b4baf9b896e608e588adad1062095e8464"
   }
 }
